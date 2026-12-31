@@ -1,0 +1,13 @@
+{
+  "name": "discord-gif-redirect",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Host GIF URLs that show a GIF to Discord preview crawlers and redirect browser visits.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@fastify/multipart": "^8.3.1",
+    "fastify": "^4.29.1"
+  }
+}
